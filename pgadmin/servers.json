@@ -1,0 +1,22 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Movie Monitoring DB (Main)",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "movie_monitoring",
+      "Username": "movie_admin",
+      "SSLMode": "prefer"
+    },
+    "2": {
+      "Name": "Movie Monitoring DB (Test)",
+      "Group": "Servers",
+      "Host": "postgres_test",
+      "Port": 5432,
+      "MaintenanceDB": "movie_monitoring_test",
+      "Username": "movie_test_admin",
+      "SSLMode": "prefer"
+    }
+  }
+}

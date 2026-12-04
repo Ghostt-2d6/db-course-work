@@ -1,0 +1,17 @@
+[project]
+name = "movie-monitoring-system"
+version = "0.1.0"
+description = "Movie Rating & Watchlist Monitoring System — Database Course Work"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["src/main.py"]
+
+[tool.coverage.report]
+show_missing = true
